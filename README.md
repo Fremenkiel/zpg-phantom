@@ -1,3 +1,8 @@
+# Deprecated
+
+> [!WARNING]
+> This repository is deprecated and has been superseded by [Fremenkiel/phantom](https://github.com/Fremenkiel/phantom). Please use that repository instead.
+
 > [!IMPORTANT]  
 > Windows is not officially supported by this lib.
 
